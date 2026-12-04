@@ -35,6 +35,9 @@ in place; the rest is judgment. Each app's CLAUDE.md links here.
 - **Everything worth sharing is in the URL.**
 - **Visible text: labels, not sentences.** A note is one short line. Explanations go in a help page or the
   README.
+- **Code comments: terse, for a seasoned engineer.** Explain what the code can't: why, invariants, non-obvious
+  constraints. Don't narrate what it does. When the explanation runs long, write it up as a markdown doc and
+  link to it from the comment.
 - **American spelling** (center, color, kilometer) in text, code and docs. Keep proper names and quoted titles
   as written (Centre County, a source titled "The centre wheel").
 - **AI disclosure:** one line under the README's Live link, `Built with [Claude Code](https://claude.com/claude-code).`
